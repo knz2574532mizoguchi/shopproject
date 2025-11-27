@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block title %}Photo Detail{% endblock %}
+
+{% block contents %}
+<br>
+<div class="container text-center">  <!-- ★ 全体を中央寄せ -->
+  <div class="row justify-content-center"> <!-- ★ 行を中央寄せ -->
+    <div class="col-md-6"> <!-- ★ 中央寄せ用の幅設定 -->
+      
+      <h2>{{ object.title }}</h2>
+      <p>{{ object.comment }}</p>
+      <br>
+      <p>{{ object.posted_at }} に投稿</p>
+
+      <p>
+        <img src="{{ object.image1.url }}" class="img-fluid" alt="{{ object.title }}">
+      </p>
+
+    </div>
+  </div>
+</div>
+{% endblock %}
